@@ -310,8 +310,8 @@ Bu repo, kodu sadece yazma değil, **anlama yolculuğuna** da destek vermek içi
 
 Her türlü soru, öneri ya da kod sohbeti için bana ulaşabilirsin:
 
-* 📧 **E-posta:** [codewithyunus@example.com](mailto:codewithyunus@example.com)
-* 🧠 **GitHub:** [@bahattinyunuscetin](https://github.com/bahattinyunuscetin)
+
+* 🧠 **GitHub:** [@arch-yunus](https://github.com/arch-yunus)
 * 📸 **Instagram:** [@codewithyunus](https://instagram.com/codewithyunus)
 
 ---
@@ -322,7 +322,7 @@ Her türlü soru, öneri ya da kod sohbeti için bana ulaşabilirsin:
 > — **Bjarne Stroustrup**
 
 Kodla kal, üretmekten korkma 🚀
-— **Bahattin Yunus Çetin**
+— **Yunus Çetin**
 
 ---
 
