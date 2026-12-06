@@ -344,3 +344,7 @@ Kodla kal, üretmekten korkma 🚀
 - [ ] Modern C++ (C++11/14/17/20) örnekleri
 - [ ] Performance benchmarking
 - [ ] Cross-platform build scripts
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
